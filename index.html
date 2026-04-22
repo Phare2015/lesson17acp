@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Objects, Arrays, and Methods</h2>
+
+<p id="objectResult"></p>
+<p id="arrayIndexResult"></p>
+<p id="arrayJoinResult"></p>
+<p id="arrayPopResult"></p>
+
+<script>
+  // Create an object
+  var person = {
+    firstName: "Valentine",
+    hobby: "Coding",
+    age: 20
+  };
+
+  // Display object properties using keys
+  document.getElementById("objectResult").innerHTML =
+    person.firstName + " loves " + person.hobby + " and is " + person.age + " years old.";
+
+  // Create an array
+  var skills = ["HTML", "CSS", "JavaScript", "Bootstrap"];
+
+  // Display element by index
+  document.getElementById("arrayIndexResult").innerHTML =
+    "Skill at index 2: " + skills[2]; // JavaScript
+
+  // Use join() to display whole array as a string
+  document.getElementById("arrayJoinResult").innerHTML =
+    "All skills joined: " + skills.join(" | ");
+
+  // Use pop() to remove last element and display updated array
+  skills.pop(); // removes "Bootstrap"
+  document.getElementById("arrayPopResult").innerHTML =
+    "After pop(): " + skills.join(", ");
+</script>
+
+</body>
+</html>
